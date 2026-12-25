@@ -1,0 +1,52 @@
+# 资料来源与延伸阅读
+
+以下是我们写作时打开过的网页，查证时间均为2026年12月。法律、指南和产品都会变化，依据某个细节行事之前，请先点开链接核对。除中文原典外，多数网页为英文。
+
+**古老的书**
+
+- 《巴比伦塔木德》和《密释纳》可以在Sefaria网站（sefaria.org）免费阅读，有希伯来文、阿拉姆文和英文。搜索卷名和页码即可，例如“Kiddushin 30b”。
+- 我们核对引文的网页：[Kiddushin 29a–30b](https://voices.sefaria.org/sheets/248763), [Bava Batra 21a](https://halakhah.com/bababathra/bababathra_21.html), [Berakhot 58a and Ta'anit 7a](https://voices.sefaria.org/sheets/40321), [Ta'anit 7a （学习伙伴）](https://www.etzion.org.il/en/halakha/studies-halakha/philosophy-halakha/rabbinical-views-pedagogy-2), [Ta'anit 23a](https://voices.sefaria.org/sheets/417001), [Eruvin 13b](https://www.myjewishlearning.com/article/eruvin-13/), [Eruvin 54b](https://torahinmotion.org/articles/thoughts-from-the-daf/eiruvin-54b-over-and-over-and-over), [Shabbat 30b–31a](https://cojs.org/babylonian-talmud-shabbat-30b-31a-the-patience-of-hillel/), [Sukkah 46b](https://www.myjewishlearning.com/2009/11/29/wise-fridays-learning-to-lie), [Bava Metzia 58b](https://voices.sefaria.org/sheets/548763), [Berakhot 4a](https://prod.sefaria.org.il/sheets/398307), [Avot 2](https://www.sefaria.org/api/texts/Pirkei_Avot.2), [Avot 4](https://www.sefaria.org/api/texts/Pirkei_Avot.4), [Avot 5](https://www.myjewishlearning.com/article/pirkei-avot-ethics-of-the-fathers-chapter-5/)
+- Forward, [关于中国“《塔木德》经商秘诀”类书籍](https://forward.com/schmooze/134365/the-business-secrets-of-the-talmud)
+- 《周礼》[地官司徒原文](https://www.daliujing.net/content/2104), 以及维基百科[关于成书年代与结构的条目](https://en.wikipedia.org/wiki/Rites_of_Zhou). 白话解释为我们所作。
+
+**婴儿、健康与发育**
+
+- 美国儿科学会，[Helping Kids Thrive in a Digital World: AAP Policy Explained](https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx)
+- 美国儿科学会，[A Parent's Guide to Safe Sleep](https://www.healthychildren.org/English/ages-stages/baby/sleep/pages/a-parents-guide-to-safe-sleep.aspx)
+- 美国儿科学会，[Botulism](https://www.healthychildren.org/english/health-issues/conditions/infections/pages/botulism.aspx)
+- 美国儿科学会，[从婴儿期开始共读](https://www.healthychildren.org/English/news/Pages/beyond-literacy-shared-reading-starting-in-infancy-offers-lifelong-benefits.aspx)，以及[关于玩耍](https://www.healthychildren.org/English/news/pages/healthier-children-play-according-to-the-aap.aspx)
+- 世界卫生组织，[五岁以下儿童活动、睡眠与屏幕指南](https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more)
+- 美国疾病控制与预防中心，[Milestones Matter](https://cdc.gov/act-early/families/milestones-matter.html)
+- 哈佛大学儿童发展中心，[Serve and Return](https://developingchild.harvard.edu/resources/5-steps-for-brain-building-serve-and-return)
+
+**孩子怎样学习**
+
+- Kuhl, Tsao and Liu (2003), [Foreign-language experience in infancy](https://pmc.ncbi.nlm.nih.gov/articles/PMC166444)
+- MIT News (2018), [对话轮次与大脑](https://news.mit.edu/2018/conversation-boost-childrens-brain-response-language-0214)
+- NPR (2025), [养育双语孩子](https://www.npr.org/2025/04/05/nx-s1-5311920/want-to-raise-bilingual-kids-first-let-go-of-a-common-myth)
+- Reading Rockets, [Findings of the National Reading Panel](https://www.readingrockets.org/topics/curriculum-and-instruction/articles/findings-national-reading-panel)
+- Laski and Siegler, [Learning from Number Board Games](https://www.cmu.edu/dietrich/psychology/cs/research-teaching/docs/2013LaskiSieglerNumberBoardGames.pdf)
+- 美国心理科学协会，[有效的学习方法](https://www.psychologicalscience.org/publications/journals/pspi/learning-techniques.html)
+
+**AI与儿童**
+
+- Wharton, [Without Guardrails, Generative AI Can Harm Education](https://knowledge.wharton.upenn.edu/article/without-guardrails-generative-ai-can-harm-education/)
+- 哈佛大学教育研究生院，[The Impact of AI on Children's Development](https://www.gse.harvard.edu/ideas/edcast/24/10/impact-ai-childrens-development)
+- Common Sense Media (2026), [AI玩具伙伴](https://about.commonsensemedia.org/press-room/press-releases/common-sense-media-warns-against-ai-toy-companions-after-research-reveals-safety-risks)
+- 美国儿科学会，[Are AI Chatbots Safe for Kids?](https://healthychildren.org/English/family-life/Media/Pages/are-ai-chatbots-safe-for-kids.aspx)
+- NeoTeo (2026), [Age limits for ChatGPT, Gemini and Claude](https://www.neoteo.com/en/chatgpt-gemini-and-claude-age-limits-in-the-us). 这是二手汇总，请阅读各产品自己的条款。
+- Davis Polk (2026), [修订后的COPPA规则](https://www.davispolk.com/insights/client-update/ftc-prioritizes-coppa-enforcement-new-compliance-obligations-take-effect)
+
+**在家教育：研究、法律与金钱**
+
+- Kunzman and Gaither, [Homeschooling in the United States: a review of select research topics](https://www.scielo.br/j/pp/a/bQgWrWW6q3FGDGBJ96ZJp8G/)
+- Medlin (2013), [Homeschooling and the Question of Socialization Revisited](https://www.stetson.edu/artsci/psychology/media/medlin-socialization-2013.pdf)
+- 约翰斯·霍普金斯教育政策研究所，[2024–25学年在家教育增长情况](https://education.jhu.edu/edpolicy/?p=1793)
+- 美国国家教育统计中心，[各州义务教育年龄](https://nces.ed.gov/programs/digest/d21/tables/dt21_234.10.asp)，以及Justia，[五十州汇总](https://justia.com/education/compulsory-education-laws-50-state-survey)
+- 在家教育法律保护协会（HSLDA），[各州法律地图](https://hslda.org/legal)，以及[新罕布什尔州HB 1268法案](https://hslda.org/post/hb-1268)
+- 康涅狄格州议会，[第26-37号公共法案摘要](https://prdext2.cga.ct.gov/2026/sum/pdf/2026SUM00037-R02HB-05468-SUM.pdf)
+- Understood, [Public resources available to homeschoolers](https://www.understood.org/en/articles/public-resources-available-to-homeschoolers)
+- 参议员阿什莉·穆迪，[关于在家教育毕业生法律的公告](https://www.moody.senate.gov/press-releases/senator-moodys-homeschool-graduation-recognition-act-signed-into-law/)
+- University Herald，[关于承认条件的报道](https://www.universityherald.com/articles/80767/20261208/homeschool-graduation-recognition-act-heads-trump-after-unanimous-senate-approval.htm)
+- 美国国税局，[Trump Accounts](https://irs.gov/TrumpAccounts)
+- Kiplinger, [529计划与在家教育](https://www.kiplinger.com/taxes/you-could-save-with-529-plans-for-homeschool-what-to-know)，以及Chase，[2026年529规则](https://chase.com/personal/investments/learning-and-insights/article/new-529-plan-rules-2026)，以及The College Investor，[关于家庭学校与529计划的未决问题](https://thecollegeinvestor.com/96528/irs-notice-2027-3-coverdell-529-k12-expenses/)
