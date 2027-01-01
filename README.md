@@ -8,7 +8,7 @@ JASON
 
 ### Teaching My Child Myself
 
-**AI teaches the parent, and the parent teaches the child.** Thirty-one chapters on raising and teaching a child at home in the USA, from the first weeks of life to adulthood, with the Talmud, the Bible and the *Rites of Zhou* beside the newest technology. Written as a plan by a parent at the start of the road, and drafted and translated with an AI assistant. It is not medical, legal or tax advice; facts were checked in December 2026.
+**AI teaches the parent, and the parent teaches the child.** Thirty-two chapters, and introductions to two books for parents, on raising and teaching a child at home in the USA, from the first weeks of life to adulthood, with the Talmud, the Bible and the *Rites of Zhou* beside the newest technology. Written as a plan by a parent at the start of the road, and drafted and translated with an AI assistant. It is not medical, legal or tax advice; facts were checked in December 2026 and January 2027.
 
 [Word file](word/book-en.docx)
 
@@ -51,13 +51,17 @@ JASON
   - Chapter 29. Money, Time, and Staying on the Same Side
   - Chapter 30. The Ideal World: Lessons from the Rites of Zhou
   - Chapter 31. Letting Go
+- **[Part Seven: The Parents' Bookshelf](en/065-bookshelf.md)**
+  - Chapter 32. Before You Teach, Learn
+  - An Introduction to *The Natural Laws of Children*
+  - An Introduction to 《阅读手册》 (*The Reading Handbook*)
 - **[Sources and Further Reading](en/07-back.md)**
 
 ## 中文
 
 ### 自己教孩子
 
-**AI教父母，父母教孩子。** 三十一章，讲在美国的家中养育和教育孩子，从出生后的头几周到成年，让《塔木德》《圣经》和《周礼》与最新的技术并肩而坐。作者是一位刚刚上路的家长，书由AI助手协助起草和翻译。本书不是医疗、法律或税务建议；事实核对于2026年12月。
+**AI教父母，父母教孩子。** 三十二章，外加两本父母必读书的导读，讲在美国的家中养育和教育孩子，从出生后的头几周到成年，让《塔木德》《圣经》和《周礼》与最新的技术并肩而坐。作者是一位刚刚上路的家长，书由AI助手协助起草和翻译。本书不是医疗、法律或税务建议；事实核对于2026年12月至2027年1月。
 
 [Word文件](word/book-zh.docx)
 
@@ -100,13 +104,17 @@ JASON
   - 第29章 钱、时间，和站在同一边
   - 第30章 理想的世界：《周礼》给我们的功课
   - 第31章 放手
+- **[第七部分 父母的书架](zh/065-bookshelf.md)**
+  - 第32章 教孩子之前，自己先学
+  - 《儿童自然法则》导读
+  - 《阅读手册》导读
 - **[资料来源与延伸阅读](zh/07-back.md)**
 
 ## Français
 
 ### Instruire mon enfant moi-même
 
-**L’IA instruit le parent, et le parent instruit l’enfant.** Trente et un chapitres pour élever et instruire un enfant à la maison aux États-Unis, des premières semaines à l’âge adulte, avec le Talmud, la Bible et les *Rites des Zhou* à côté de la technologie la plus récente. Un projet écrit par un parent au début du chemin, rédigé et traduit avec un assistant d’IA. Ce livre ne remplace pas un avis médical, juridique ou fiscal ; faits vérifiés en décembre 2026.
+**L’IA instruit le parent, et le parent instruit l’enfant.** Trente-deux chapitres, et des introductions à deux livres pour les parents, pour élever et instruire un enfant à la maison aux États-Unis, des premières semaines à l’âge adulte, avec le Talmud, la Bible et les *Rites des Zhou* à côté de la technologie la plus récente. Un projet écrit par un parent au début du chemin, rédigé et traduit avec un assistant d’IA. Ce livre ne remplace pas un avis médical, juridique ou fiscal ; faits vérifiés en décembre 2026 et janvier 2027.
 
 [Fichier Word](word/book-fr.docx)
 
@@ -149,4 +157,8 @@ JASON
   - Chapitre 29. L’argent, le temps, et rester du même côté
   - Chapitre 30. Le monde idéal : leçons des Rites des Zhou
   - Chapitre 31. Laisser partir
+- **[Septième partie : La bibliothèque des parents](fr/065-bookshelf.md)**
+  - Chapitre 32. Avant d’enseigner, apprendre
+  - Introduction aux *Lois naturelles de l’enfant*
+  - Introduction à 《阅读手册》 (*Le Manuel de lecture*)
 - **[Sources et lectures](fr/07-back.md)**

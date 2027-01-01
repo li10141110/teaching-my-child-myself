@@ -4,7 +4,7 @@ This is a book by a parent, for parents. In keeping with its subject, it was dra
 
 It is written near the beginning of the road. Where the book talks about babies, it describes the stage our family is in now. Where it talks about a ten-year-old or a teenager, it describes a plan, built from research and from what other families have learned. We say which is which, because a parent who claims to have finished a journey they have just started is not worth following.
 
-One idea runs through all thirty-one chapters: **AI teaches the parent, and the parent teaches the child.** In the early years, the child hardly needs to see the machine at all. Later the child learns to use it, first beside us and then alone. If you remember only one sentence from this book, keep that one.
+One idea runs through the whole book: **AI teaches the parent, and the parent teaches the child.** In the early years, the child hardly needs to see the machine at all. Later the child learns to use it, first beside us and then alone. If you remember only one sentence from this book, keep that one.
 
 ## Old books beside a new machine
 

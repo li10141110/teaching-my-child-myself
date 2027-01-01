@@ -50,3 +50,24 @@
 - University Herald，[关于承认条件的报道](https://www.universityherald.com/articles/80767/20261208/homeschool-graduation-recognition-act-heads-trump-after-unanimous-senate-approval.htm)
 - 美国国税局，[Trump Accounts](https://irs.gov/TrumpAccounts)
 - Kiplinger, [529计划与在家教育](https://www.kiplinger.com/taxes/you-could-save-with-529-plans-for-homeschool-what-to-know)，以及Chase，[2026年529规则](https://chase.com/personal/investments/learning-and-insights/article/new-529-plan-rules-2026)，以及The College Investor，[关于家庭学校与529计划的未决问题](https://thecollegeinvestor.com/96528/irs-notice-2027-3-coverdell-529-k12-expenses/)
+
+**父母的书架（第32章与两篇导读；查证时间为2027年1月）**
+
+- 国际蒙台梭利协会，[敏感期](https://archives.montessori-ami.org/help/glossary/sensitive-periods)，以及Montessori Academy，[附大致年龄的列表](https://montessoriacademy.com.au/the-sensitive-periods/)
+- 美国国家科学院，[From Neurons to Neighborhoods，第2章](https://www.nationalacademies.org/read/9824/chapter/4)，以及约翰·布鲁尔为布鲁金斯学会所写的[Windows of Opportunity: Their Seductive Appeal](https://www.brookings.edu/articles/windows-of-opportunity-their-seductive-appeal/)
+- Nelson等（2007），[布加勒斯特早期干预项目](https://pubmed.ncbi.nlm.nih.gov/18096809/)
+- 美国儿科学会，[预防噎呛](https://www.healthychildren.org/English/health-issues/injuries-emergencies/Pages/Choking-Prevention.aspx)
+- Randolph等（2023），[蒙台梭利研究综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC10406168/)，以及Gentaz与Richard（2022），[一篇更保留的综述](https://pmc.ncbi.nlm.nih.gov/articles/PMC8870616)
+- 哈佛大学儿童发展中心，[Brain Architecture](https://developingchild.harvard.edu/key-concept/brain-architecture)，以及[锻炼执行功能的活动](https://developingchild.harvard.edu/wp-content/uploads/2024/10/Enhancing-and-Practicing-Executive-Function-Skills-with-Children-from-Infancy-to-Adolescence-1.pdf)
+- 美国国家神经疾病与中风研究所，[Know Your Brain](https://www.ninds.nih.gov/node/8168)，以及BrainFacts，[关于神经递质](https://www.brainfacts.org/brain-anatomy-and-function/cells-and-circuits/2012/classical-neurotransmitters-brain-communicators)
+- Kurdziel、Duclos与Spencer（2013），[学龄前儿童的午睡与学习](https://pmc.ncbi.nlm.nih.gov/articles/PMC3808582)，以及Gruber、Gelman与Ranganath（2014），[好奇心与记忆](https://pmc.ncbi.nlm.nih.gov/articles/PMC4252494)
+- Watts、Duncan与Quan（2018），[重新检验棉花糖实验](https://pmc.ncbi.nlm.nih.gov/articles/PMC6050075)
+- Deci、Koestner与Ryan（1999），[奖励与内在动机](https://depts.washington.edu/techdocs/papers/deciExtrinsicRewardsAndIntrinsicMotivation99.pdf)，以及Warneken与Tomasello（2008），[奖励与幼儿的助人行为](https://scholars.duke.edu/publication/1458228)
+- 塞利娜·阿尔瓦雷斯，[Our approach](https://www.celinealvarez.org/en/our-approach)、[Results over three years](https://www.celinealvarez.org/en/results-over-three-years)、[四条黄金法则](https://www.celinealvarez.org/en/brain-plasticity-4-golden-rules)和[Practical activities](https://www.celinealvarez.org/en/practical-activities)
+- 关于她的争论：Calepin Parentalité，[概述](https://www.calepin-parentalite.fr/ressources/celine-alvarez-professeure-des-ecoles-auteure-et-conferenciere/)，以及让-马克·拉马尔，[一篇哲学批评](https://www.sofphied.org/annuel-de-la-recherche-en-philosophie-de-l-education/arphe-2020/dossier/article/l-utopie-neuromontessorienne-de-celine-alvarez)，均为法文
+- 豆瓣上的《阅读手册》，[2020年版](https://book.douban.com/subject/34993976/)和[2024年版](https://book.douban.com/subject/37027297/)；[作者访谈](https://www.colossusjinxin.com/5595.html)；[一位读者对作者的介绍](https://book.douban.com/review/16203362/)；[一位读者整理的八种技术](https://book.douban.com/review/12633776/)，均为中文
+- Mol与Bus（2011），[To Read or Not to Read](https://scholarlypublications.universiteitleiden.nl/access/item%3A2899523/view)，以及Montag、Jones与Smith（2015），[绘本里的词](https://pmc.ncbi.nlm.nih.gov/articles/PMC4567506)
+- 俄亥俄州立大学，[让孩子注意文字的研究](https://news.osu.edu/node/17001)
+- 内华达大学里诺分校，[家庭藏书研究](https://www.unr.edu/nevada-today/news/2010/books-in-the-home-as-important-as-parents-education-level)
+- 伦敦大学学院（2025），[为乐趣而阅读](https://www.ucl.ac.uk/news/2025/aug/proportion-americans-reading-pleasure-fell-40-over-20-years)，以及皮尤研究中心（2026），[谁在读书](https://www.pewresearch.org/short-reads/2026/04/09/americans-still-opt-for-print-books-over-digital-or-audio-versions-few-are-in-book-clubs/)
+- 《塔木德》，[Kiddushin 29b](https://www.etzion.org.il/en/daf-29b-continued)

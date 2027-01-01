@@ -4,7 +4,7 @@ Ce livre est celui d’un parent, pour d’autres parents. Fidèle à son sujet,
 
 Il est écrit presque au début du chemin. Quand il parle des bébés, il décrit l’étape où se trouve notre famille aujourd’hui. Quand il parle d’un enfant de dix ans ou d’un adolescent, il décrit un projet, nourri par la recherche et par l’expérience d’autres familles. Nous dirons toujours ce qui relève de l’un ou de l’autre : un parent qui prétend avoir achevé un voyage qu’il vient de commencer ne mérite pas d’être suivi.
 
-Une idée traverse les trente et un chapitres : **l’IA instruit le parent, et le parent instruit l’enfant.** Dans les premières années, l’enfant n’a presque pas besoin de voir la machine. Plus tard, il apprend à s’en servir, d’abord à nos côtés, puis seul. Si vous ne deviez retenir qu’une phrase de ce livre, gardez celle-là.
+Une idée traverse tout le livre : **l’IA instruit le parent, et le parent instruit l’enfant.** Dans les premières années, l’enfant n’a presque pas besoin de voir la machine. Plus tard, il apprend à s’en servir, d’abord à nos côtés, puis seul. Si vous ne deviez retenir qu’une phrase de ce livre, gardez celle-là.
 
 ## De vieux livres à côté d’une machine neuve
 
